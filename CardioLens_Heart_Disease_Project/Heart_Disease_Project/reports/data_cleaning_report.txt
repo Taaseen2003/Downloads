@@ -1,0 +1,12 @@
+HEART DISEASE DATA CLEANING REPORT
+======================================
+Input rows: 303
+Rows after cleaning: 302
+Duplicate rows removed: 1
+Missing cells before cleaning: 0
+Missing cells after cleaning: 0
+Columns retained: 14
+Target counts: {0: 138, 1: 164}
+Cleaned file: data\heart_cleaned.csv
+
+Note: this script removes rows with missing values and exact duplicate rows.

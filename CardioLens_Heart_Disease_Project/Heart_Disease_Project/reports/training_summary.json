@@ -1,0 +1,18 @@
+{
+  "selected_model": "Support Vector Machine",
+  "rows_used": 302,
+  "train_rows": 241,
+  "test_rows": 61,
+  "random_state": 42,
+  "selection_rule": "Highest recall, then ROC-AUC",
+  "confusion_matrix": [
+    [
+      21,
+      7
+    ],
+    [
+      4,
+      29
+    ]
+  ]
+}
